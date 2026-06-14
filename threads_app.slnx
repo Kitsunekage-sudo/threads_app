@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="threads_app/threads_app.vcxproj" />
+  <Project Path="threads_app_2/threads_app_2.vcxproj" />
+  <Project Path="threads_app_3/threads_app_3.vcxproj" />
+  <Project Path="threads_app_4/threads_app_4.vcxproj" />
+  <Project Path="threads_app_5/threads_app_5.vcxproj" />
+</Solution>
